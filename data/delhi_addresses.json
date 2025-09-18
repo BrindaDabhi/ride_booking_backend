@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "address": "India Gate, Rajpath, New Delhi, Delhi 110001",
+    "latitude": 28.6129,
+    "longitude": 77.2295
+  },
+  {
+    "id": 2,
+    "address": "Red Fort, Netaji Subhash Marg, Chandni Chowk, Delhi 110006",
+    "latitude": 28.6562,
+    "longitude": 77.241
+  },
+  {
+    "id": 3,
+    "address": "Qutub Minar, Mehrauli, New Delhi, Delhi 110030",
+    "latitude": 28.5245,
+    "longitude": 77.1855
+  },
+  {
+    "id": 4,
+    "address": "Lotus Temple, Kalkaji, New Delhi, Delhi 110019",
+    "latitude": 28.5535,
+    "longitude": 77.2588
+  },
+  {
+    "id": 5,
+    "address": "Akshardham Temple, Noida Mor, New Delhi, Delhi 110092",
+    "latitude": 28.6127,
+    "longitude": 77.2773
+  },
+  {
+    "id": 6,
+    "address": "Jama Masjid, Meena Bazaar, Chandni Chowk, Delhi 110006",
+    "latitude": 28.6507,
+    "longitude": 77.2334
+  },
+  {
+    "id": 7,
+    "address": "Raj Ghat, Mahatma Gandhi Road, New Delhi, Delhi 110006",
+    "latitude": 28.64,
+    "longitude": 77.2495
+  },
+  {
+    "id": 8,
+    "address": "Connaught Place, Rajiv Chowk, New Delhi, Delhi 110001",
+    "latitude": 28.6315,
+    "longitude": 77.2167
+  },
+  {
+    "id": 9,
+    "address": "Hauz Khas Village, South Delhi, Delhi 110016",
+    "latitude": 28.5537,
+    "longitude": 77.1926
+  },
+  {
+    "id": 10,
+    "address": "Lodhi Garden, Lodhi Estate, New Delhi, Delhi 110003",
+    "latitude": 28.5933,
+    "longitude": 77.2197
+  }
+]

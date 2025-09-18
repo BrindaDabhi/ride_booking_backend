@@ -1,0 +1,69 @@
+{
+    "drivers": [
+        {
+            "id": "D2001",
+            "name": "Ramesh Kumar",
+            "email": "ramesh.kumar@example.com",
+            "phone": "+91-9812345678",
+            "vehicle": "Honda City DL8CAB1234",
+            "status": "pending",
+            "location": {
+                "latitude": 28.7041,
+                "longitude": 77.1025,
+                "address": "Karol Bagh, New Delhi, India"
+            }
+        },
+        {
+            "id": "D2002",
+            "name": "Suresh Yadav",
+            "email": "suresh.yadav@example.com",
+            "phone": "+91-9823456789",
+            "vehicle": "Maruti Swift MH12AB4321",
+            "status": "pending",
+            "location": {
+                "latitude": 19.2183,
+                "longitude": 72.9781,
+                "address": "Andheri East, Mumbai, India"
+            }
+        },
+        {
+            "id": "D2003",
+            "name": "Anil Singh",
+            "email": "anil.singh@example.com",
+            "phone": "+91-9834567890",
+            "vehicle": "Hyundai i20 TN09CD5678",
+            "status": "pending",
+            "location": {
+                "latitude": 13.0352,
+                "longitude": 80.2445,
+                "address": "Velachery, Chennai, India"
+            }
+        },
+        {
+            "id": "D2004",
+            "name": "Mahesh Gupta",
+            "email": "mahesh.gupta@example.com",
+            "phone": "+91-9845678901",
+            "vehicle": "Toyota Innova WB20EF1234",
+            "status": "pending",
+            "location": {
+                "latitude": 22.5726,
+                "longitude": 88.3639,
+                "address": "Salt Lake, Kolkata, India"
+            }
+        },
+        {
+            "id": "D2005",
+            "name": "Ravi Teja",
+            "email": "ravi.teja@example.com",
+            "phone": "+91-9856789012",
+            "vehicle": "Suzuki Dzire TS07GH4321",
+            "status": "blocked",
+            "location": {
+                "latitude": 17.4435,
+                "longitude": 78.3772,
+                "address": "Madhapur, Hyderabad, India"
+            }
+        }
+    ]
+}

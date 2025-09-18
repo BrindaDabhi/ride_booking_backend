@@ -1,0 +1,66 @@
+{
+  "info": {
+    "name": "Ride Booking API - JSON Backend",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Book Ride",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": {
+          "raw": "http://localhost:3001/api/rides/book",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3001",
+          "path": ["api", "rides", "book"]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"userId\": \"U1001\", \"pickupAddressId\": 1, \"dropAddressId\": 3 }"
+        }
+      }
+    },
+    {
+      "name": "Driver: Get Requests",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3001/api/driver/rides/requests?driverId=D2001",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3001",
+          "path": ["api", "driver", "rides", "requests"],
+          "query": [{ "key": "driverId", "value": "D2001" }]
+        }
+      }
+    },
+    {
+      "name": "Driver: Accept Ride",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": {
+          "raw": "http://localhost:3001/api/driver/rides/:id/accept",
+          "host": ["localhost"],
+          "port": "3001",
+          "path": ["api", "driver", "rides", ":id", "accept"]
+        },
+        "body": { "mode": "raw", "raw": "{ \"driverId\": \"D2001\" }" }
+      }
+    },
+    {
+      "name": "Admin: List Users",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3001/api/admin/users",
+          "host": ["localhost"],
+          "port": "3001",
+          "path": ["api", "admin", "users"]
+        }
+      }
+    }
+  ]
+}

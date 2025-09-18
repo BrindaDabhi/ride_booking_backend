@@ -1,0 +1,59 @@
+{
+    "users": [
+        {
+            "id": "U1001",
+            "name": "Amit Sharma",
+            "email": "amit.sharma@example.com",
+            "phone": "+91-9876543210",
+            "location": {
+                "latitude": 28.6139,
+                "longitude": 77.209,
+                "address": "Connaught Place, New Delhi, India"
+            }
+        },
+        {
+            "id": "U1002",
+            "name": "Priya Verma",
+            "email": "priya.verma@example.com",
+            "phone": "+91-9988776655",
+            "location": {
+                "latitude": 19.076,
+                "longitude": 72.8777,
+                "address": "Bandra West, Mumbai, India"
+            }
+        },
+        {
+            "id": "U1003",
+            "name": "Rahul Mehta",
+            "email": "rahul.mehta@example.com",
+            "phone": "+91-9123456780",
+            "location": {
+                "latitude": 13.0827,
+                "longitude": 80.2707,
+                "address": "T. Nagar, Chennai, India"
+            }
+        },
+        {
+            "id": "U1004",
+            "name": "Sneha Patel",
+            "email": "sneha.patel@example.com",
+            "phone": "+91-9345678901",
+            "location": {
+                "latitude": 22.5726,
+                "longitude": 88.3639,
+                "address": "Park Street, Kolkata, India"
+            }
+        },
+        {
+            "id": "U1005",
+            "name": "Arjun Reddy",
+            "email": "arjun.reddy@example.com",
+            "phone": "+91-9876501234",
+            "location": {
+                "latitude": 17.385,
+                "longitude": 78.4867,
+                "address": "Banjara Hills, Hyderabad, India"
+            }
+        }
+    ]
+}
